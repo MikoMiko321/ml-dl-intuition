@@ -1,0 +1,24 @@
+[project]
+name = "ml-dl-intuition"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Barinov Mikhail",email = "barinov_m@tochka.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[tool.poetry]
+
+[tool.poetry.group.dev.dependencies]
+black = "^25.1.0"
+flake8 = "^7.3.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 79
